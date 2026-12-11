@@ -12,7 +12,7 @@ This organisation hosts the source code and related artefacts of the tools devel
 
 ### [DSDTaxonomy](https://github.com/MLEvol/DSDTaxonomy)
 
-Website of the **Taxonomy of Dataset Differences for ML Pipeline Evolution**. The taxonomy classifies the changes that can occur between two versions of a dataset into five dimensions and fifteen elementary change categories. The taxonomy is stored as structured data (YAML), and the site is generated from it with Zensical and deployed to GitHub Pages.
+Website of the **Taxonomy of Dataset Differences for ML Pipeline Evolution**. The taxonomy classifies the differnces that can occur between two versions of a dataset into five dimensions and fifteen elementary change categories. The taxonomy is stored as structured data (YAML), and the site is generated from it with Zensical and deployed to GitHub Pages.
 
 - Website: <https://mlevol.github.io/DSDTaxonomy/>
 - Paper: A. Abelló, C. Gómez, L. López, C. Ayala. "A Taxonomy of Dataset Changes for Supporting Machine Learning Pipeline Evolution." PROFES 2026, LNCS vol. 17339, 2027. <https://doi.org/10.1007/978-3-032-45954-1_32>
@@ -20,7 +20,7 @@ Website of the **Taxonomy of Dataset Differences for ML Pipeline Evolution**. Th
 
 ### [DSDifferences](https://github.com/MLEvol/DSDifferences)
 
-Automated pipeline that analyses how datasets hosted on Hugging Face change between consecutive versions. Using the public Hugging Face API, it identifies datasets with multiple versions, extracts the differences between consecutive versions and classifies the type of change. Results are loaded into a DuckDB data warehouse (built with dbt) and can be explored through a read-only Streamlit interface. The pipeline can run locally or with Docker.
+Automated pipeline that analyses the how datasets hosted on Hugging Face change between consecutive versions. Using the public Hugging Face API, it identifies datasets with multiple versions, extracts the differences between consecutive versions and classifies the type of change. Results are loaded into a DuckDB data warehouse (built with dbt) and can be explored through a read-only Streamlit interface. The pipeline can run locally or with Docker.
 
 - Language: Python
 - Documentation: in Catalan (see `docs/README.md` in the repository)
